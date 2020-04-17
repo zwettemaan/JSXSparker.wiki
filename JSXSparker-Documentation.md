@@ -26,7 +26,7 @@ Unzip the archive.
 
 You should now have a directory `JSXSparker-master`. You can rename this to a more descriptive name if you want, or leave it if you're still experimenting.
 
-## Mac: dequarantine the JSXSparkerConfig application
+## Mac Only: dequarantine the JSXSparkerConfig application
 
 By default, the JSXSparkerConfig application will not run correctly on your Mac.
 
@@ -46,7 +46,9 @@ You can close the Terminal window after the dequarantine is complete.
 
 ## Convert the templates into a useful script
 
-Double-click the Mac/JSXSparkerConfig.app or Windows\JSXSparkerConfig.exe app.
+Mac: in the Finder, double-click the `Mac/JSXSparkerConfig.app` icon.
+
+Windows: in Explorer, double-click the `Windows\JSXSparkerConfig.exe` icon.
 
 A dialog should appear. In this dialog you can configure some basic elements of the script that will be generated.
 
@@ -56,7 +58,54 @@ For your first run-through, you can leave all the settings as they are and immed
 
 Later on, you can start experimenting and change some of the settings. When you hover over the setting, some helpful info will be displayed.
 
+## Editing the script
 
+Your script has now been generated in the file `run.jsx`. 
+
+Make sure to use a proper text editor (VSCode, Sublime Text, BBEdit, UltraEdit, Notepad++, TextWrangler, Atom, TextMate...). Do not use a word processor (MS Word, Pages, TextEdit, WordPad...). 
+
+Open/Save with a word processor will almost certainly change the script in weird and wonderful ways and the script will not run any more.
+
+The script is pre-configured with a VSCode workspace. If you have VSCode installed with the optional ExtendScript Debugger, you can simply open the workspace file you find in the VSCode subdirectory.
+
+I am assuming you have Adobe InDesign 2020 installed. If not, the following process will also work using any of the other supported applications, but the details will be slightly different (e.g. InDesign scripts will be run from the Scripts panel, whereas Illustrator scripts will run from the File - Scripts menu).
+
+`run.jsx` will be similar to:
+```
+//@target InDesign
+
+//@include "jsx/runtime.jsx"
+
+main();
+
+function main() {
+	
+	JSPK.initScript();
+
+	// Your code here...
+	alert("Hello World");
+
+}
+```
+Change the script to read:
+```
+//@target InDesign
+
+//@include "jsx/runtime.jsx"
+
+main();
+
+function main() {
+	
+	JSPK.initScript();
+
+	var name = prompt("What is your name");
+	if (name != "") {
+		alert("Hello " + name);
+	}
+
+}
+```
 
 
 
