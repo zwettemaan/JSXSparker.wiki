@@ -38,13 +38,19 @@ Right-click or Ctrl-click this icon and select 'Open' from the contextual menu.
 
 If a dialog shows up, click 'Open'.
 
+<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/dequarantine.png" width="600">
+
 You can close the Terminal window after the dequarantine is complete.
+
+<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/console.png" width="600">
 
 ## Convert the templates into a useful script
 
 Double-click the Mac/JSXSparkerConfig.app or Windows\JSXSparkerConfig.exe app.
 
 A dialog should appear. In this dialog you can configure some basic elements of the script that will be generated.
+
+<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/config.png" width="600">
 
 For your first run-through, you can leave all the settings as they are and immediately click the _Generate_ button.
 
