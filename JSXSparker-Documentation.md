@@ -1,1 +1,56 @@
-(Why)[why]
+# How to use
+
+## Before we start
+
+JSXSparker is set up so it is easy to go back to square 1 and 'start over', which is a useful feature while you're still exploring. Take time to experiment!
+
+JSXSparker is mostly command-line driven. That might be a bit scary at first, but I've done my best to make it as easy as possible. 
+
+Nearly all command-line scripts can be double-clicked in the Finder or in Explorer. You will rarely need to type command lines.
+
+You will see some text-based console windows flash by, and you might need to read and make sense of what's in them. 
+
+That can be disconcerting in the beginning. Console windows tend to be filled with a lot of unimportant gobbledygook, mixed with some small nuggets of useful information.
+
+It will take some getting used to, but after a while, you'll be able to tell what's the useful info and what's the useless fluff being shown in those console windows.
+
+Familiarize yourself with the JSXSparker workflow and go through the motions a few times.
+
+## Make a copy of JSXSparker
+
+Visit the Github repository and download JSXSparker. The latest version can always be found at:
+
+https://github.com/zwettemaan/JSXSparker/archive/master.zip
+
+Unzip the archive.
+
+You should now have a directory `JSXSparker-master`. You can rename this to a more descriptive name if you want, or leave it if you're still experimenting.
+
+## Mac: dequarantine the JSXSparkerConfig application
+
+By default, the JSXSparkerConfig application will not run correctly on your Mac.
+
+To allow it to function you _must_ run a command line script after unzipping the archive. You need to do this every time you go back to square 1, immediately after you unzip the archive. It only needs to be done once after unzipping. Once it's done, it's done and does not need to be done again until you trash the folder, and start over with a fresh unzip.
+
+Use the Finder to find the `Mac/initialSetupConfigApp.command` icon.
+
+Right-click or Ctrl-click this icon and select 'Open' from the contextual menu.
+
+If a dialog shows up, click 'Open'.
+
+You can close the Terminal window after the dequarantine is complete.
+
+## Convert the templates into a useful script
+
+Double-click the Mac/JSXSparkerConfig.app or Windows\JSXSparkerConfig.exe app.
+
+A dialog should appear. In this dialog you can configure some basic elements of the script that will be generated.
+
+For your first run-through, you can leave all the settings as they are and immediately click the _Generate_ button.
+
+Later on, you can start experimenting and change some of the settings. When you hover over the setting, some helpful info will be displayed.
+
+
+
+
+
