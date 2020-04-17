@@ -68,9 +68,11 @@ A dialog should appear. In this dialog you can configure some basic elements of 
 
 <img src="https://github.com/zwettemaan/JSXSparker/wiki/images/config.png" width="600">
 
+When you hover over the setting, some helpful info will be displayed.
+
 For your first run-through, you can leave all the settings as they are and immediately click the _Generate_ button.
 
-Later on, you can start experimenting and change some of the settings. When you hover over the setting, some helpful info will be displayed.
+Later on, you can start experimenting and change some of the settings. 
 
 ## Editing the script
 
