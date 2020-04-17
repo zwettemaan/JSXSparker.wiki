@@ -126,6 +126,42 @@ function main() {
 
 }
 ```
+## Running the script
+
+There are multiple ways to do this.
+
+### Installing the script
+
+The first option is to install the script into the application.
+
+For InDesign, this will make the script appear on the Scripts Panel. 
+
+For Illustrator, this will add the script to the File - Scripts menu.
+
+On Mac: In the Finder, double-click the command-line script `Mac/localDebugInstall.command`
+
+On Windows: In Explorer, double-click the command-line script `Windows\localDebugInstall.bat`
+
+The script will now be available in the application and you can run it by double-clicking `run.jsx` or selecting the script name from the File - Scripts menu.
+
+Note that JSXSparker is using symbolic links: the script is NOT copied to the Scripts Panel directory. Instead, the Scripts Panel directory will contain a symbolic link to the script inside the JSXSparker-master directory. 
+
+By not making a copy of the script, we can avoid ending up with two separate copies of the script which can cause a lot of confusion.
+
+### Removing the script
+
+After testing, you might want to remove the script from the Scripts Panel or Scripts menu item. 
+
+To do that, double-click `Mac/clean.command` or `Windows\clean.bat`
+
+### Running the script from VSCode
+
+We can also debug and run the script from the debugger, without needing to install it.
+
+In VSCode open the workspace file VSCode/JSXSparker.code-workspace file. 
+
+You can click the 'debugger' icon. You should then see a JSXSparker debug configuration. Click the green arrow to run in the debugger.
+
 
 
 
