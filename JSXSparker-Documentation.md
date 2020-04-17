@@ -16,6 +16,10 @@ It will take some getting used to, but after a while, you'll be able to tell wha
 
 Familiarize yourself with the JSXSparker workflow and go through the motions a few times.
 
+Also keep in mind that JSXSparker has two separate, intertwined parts: a template processing system (JSXSparkerConfig) and a collection of template files.
+
+If you prefer a totally different coding style, nothing stops you from replacing the template files with your own, while still retaining the template processing features offered by JSXSparkerConfig.
+
 ## Set up your workstation
 
 In order to follow along with the cookbook below, you need to make sure your computer is set up propery.
