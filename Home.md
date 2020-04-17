@@ -1,1 +1,1 @@
-Welcome to the JSXSparker wiki!
+[JSXSparker Documentation](wiki/JSXSparker-Documentation)
