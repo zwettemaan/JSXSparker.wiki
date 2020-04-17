@@ -25,5 +25,5 @@ The workflow is as follows:
 3) (Optional): Detach your JSXSparker directory. This cuts the umbilical cord between your local copy and this Github repository. You now have an independent scripting project with helper scripts at your disposal.
 4) Use the facilities of JSXSparker to install your script, run your script, debug your script. JSXSparker knows where to install your script, how to configure VSCode...
 
-Each of these steps is explained in more detail in the [documentation](wiki/JSXSparker-Documentation).
+Each of these steps is explained in more detail in the [documentation](JSXSparker-Documentation).
 
