@@ -24,7 +24,7 @@ If you prefer a totally different coding style, nothing stops you from replacing
 
 In order to follow along with the cookbook below, you need to make sure your computer is set up propery.
 
-1) Preferably, you need to have Adobe InDesign 2020 or higher installed.  It also works with other Adobe Creative Cloud apps, but some of the details will be slightly different: all apps handle ExtendScript slightly differently.
+1) Preferably, you need to have Adobe InDesign 2020 or higher installed.  It also works with other Adobe Creative Cloud apps, but some of the details will be different: all apps handle ExtendScript slightly differently.
 
 2) You need Visual Studio Code installed
 
