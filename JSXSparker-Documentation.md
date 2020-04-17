@@ -56,7 +56,7 @@ Right-click or Ctrl-click this icon and select 'Open' from the contextual menu.
 
 If a dialog shows up, click 'Open'.
 
-<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/dequarantine.png" width="600">
+<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/dequarantine.png" width="300">
 
 You can close the Terminal window after the dequarantine is complete.
 
