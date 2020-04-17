@@ -16,6 +16,20 @@ It will take some getting used to, but after a while, you'll be able to tell wha
 
 Familiarize yourself with the JSXSparker workflow and go through the motions a few times.
 
+## Set up your workstation
+
+In order to follow along with the cookbook below, you need to make sure your computer is set up propery.
+
+1) Preferably, you need to have Adobe InDesign 2020 or higher installed.  It also works with other Adobe Creative Cloud apps, but some of the details will be slightly different: all apps handle ExtendScript slightly differently.
+
+2) You need Visual Studio Code installed
+
+https://code.visualstudio.com/
+
+3) You need the ExtendScript Debugger plugin installed
+
+https://marketplace.visualstudio.com/items?itemName=Adobe.extendscript-debug
+
 ## Make a copy of JSXSparker
 
 Visit the Github repository and download JSXSparker. The latest version can always be found at:
@@ -60,13 +74,17 @@ Later on, you can start experimenting and change some of the settings. When you 
 
 ## Editing the script
 
-Your script has now been generated in the file `run.jsx`. 
+Your starter script has now been generated in the file `run.jsx`. 
 
-Make sure to use a proper text editor (VSCode, Sublime Text, BBEdit, UltraEdit, Notepad++, TextWrangler, Atom, TextMate...). Do not use a word processor (MS Word, Pages, TextEdit, WordPad...). 
+Make sure to use a proper text editor (VSCode, Sublime Text, BBEdit, UltraEdit, Notepad++, TextWrangler, Atom, TextMate...). 
+
+Do not use a word processor (MS Word, Pages, TextEdit, WordPad...). 
 
 Open/Save with a word processor will almost certainly change the script in weird and wonderful ways and the script will not run any more.
 
-The script is pre-configured with a VSCode workspace. If you have VSCode installed with the optional ExtendScript Debugger, you can simply open the workspace file you find in the VSCode subdirectory.
+The script is pre-configured with a VSCode workspace. 
+
+If you have VSCode installed with the optional ExtendScript Debugger, you can simply open the workspace file you find in the VSCode subdirectory.
 
 I am assuming you have Adobe InDesign 2020 installed. If not, the following process will also work using any of the other supported applications, but the details will be slightly different (e.g. InDesign scripts will be run from the Scripts panel, whereas Illustrator scripts will run from the File - Scripts menu).
 
