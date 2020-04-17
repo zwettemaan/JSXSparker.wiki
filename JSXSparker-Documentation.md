@@ -38,7 +38,7 @@ https://github.com/zwettemaan/JSXSparker/archive/master.zip
 
 Unzip the archive.
 
-You should now have a directory `JSXSparker-master`. You can rename this to a more descriptive name if you want, or leave it if you're still experimenting.
+You should now have a directory `JSXSparker-master`. You can rename this to a more descriptive name if you want, or leave it as-is if you're still experimenting.
 
 ## Mac Only: dequarantine the JSXSparkerConfig application
 
