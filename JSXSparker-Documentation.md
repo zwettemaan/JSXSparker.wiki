@@ -6,7 +6,7 @@ NOTE: This project is current an alpha version. A fair number of things are stil
 
 ### About
 
-_JSXSparker_ is about getting your feet wet with ExtendScript scripting. 
+_JSXSparker_ is about hitting the ground running. It comes in handy when you start a new scripting project: get the basic scaffolding up in no time. And for beginners, it's about getting your feet wet with ExtendScript scripting. 
 
 It allows you to ignore a lot of technical 'plumbing' and go straight to the core. A few clicks, and you'll be writing scripts, without worrying about how to set things up. Even a newbie can go from downloading _JSXSparker_ to running their first script in less than a minute.
 
