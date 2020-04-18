@@ -2,53 +2,88 @@
 
 ## Before we start
 
-JSXSparker is set up so it is easy to go back to square 1 and 'start over', which is a useful feature while you're still exploring. Take time to experiment!
+### About
 
-JSXSparker is mostly command-line driven. That might be a bit scary at first, but I've done my best to make it as easy as possible. 
+_JSXSparker_ is about getting your feet wet with ExtendScript scripting. 
 
-Nearly all command-line scripts can be double-clicked in the Finder or in Explorer. You will rarely need to type command lines.
+It allows you to ignore a lot of technical 'plumbing' and go straight to the core. A few clicks, and you'll be writing scripts, without worrying about how to set things up. Even a newbie can go from downloading _JSXSparker_ to running their first script in less than a minute.
 
-You will see some text-based console windows flash by, and you might need to read and make sense of what's in them. 
+### Poke and Prod
 
-That can be disconcerting in the beginning. Console windows tend to be filled with a lot of unimportant gobbledygook, mixed with some small nuggets of useful information.
+_JSXSparker_ is designed to make it is easy to go back to square 1 and 'start over'. This is a useful feature while you're still exploring. Take time to experiment!
 
-It will take some getting used to, but after a while, you'll be able to tell what's the useful info and what's the useless fluff being shown in those console windows.
+### Command Line The Easy Way
 
-Familiarize yourself with the JSXSparker workflow and go through the motions a few times.
+_JSXSparker_ is mostly command-line driven. That might sound scary, but you'll see it is not a big deal. I've done my best to make it as easy as possible.
 
-Also keep in mind that JSXSparker has two separate, intertwined parts: a template processing system (JSXSparkerConfig) and a collection of template files.
+Nearly all command-line scripts can be double-clicked in the Finder or in Explorer. You will rarely need to type command lines into a console window.
 
-If you prefer a totally different coding style, nothing stops you from replacing the template files with your own, while still retaining the template processing features offered by JSXSparkerConfig.
+The advantage of using command-line scripts is that you can inspect them with a text editor. I've written them to be self-explanatory. Even if you don't fully understand what's going on, you'll often be able to get the gist of what is going on by reading the command line scripts in a text editor.
+
+### Hold Your Horses - It Is Not a Script ...Yet.
+
+Take note that _JSXSparker_ is NOT a starter script. It is a _precursor_ to a starter script. 
+
+_JSXSparker_ is a template that can customized to become a starter script with a few clicks. 
+
+Immediately after you get hold of _JSXSparker_, there is no script to run yet. 
+You first need to go through a configuration step, and only then will the script be ready to run.
+
+### Console Windows
+
+As you go through the motions, you will see some text-based console windows flash by, and you might need to pay attention and read and make sense of what's in them. 
+
+That can be disconcerting in the beginning. Console windows tend to get filled with a lot of unimportant gobbledygook, mixed with some small nuggets of useful information.
+
+It will take some getting used to, but after a while, you'll be able to tell between what is the useful info and what is the useless fluff being shown in those console windows. I've tried to make relevant info as obvious as possible, e.g. by adding white space to the console output.
+
+### Rinse, Repeat
+
+To start off, familiarize yourself with the _JSXSparker_ workflow and go through the motions a few times: download from Github, unzip, set up, run... rinse, repeat.
+
+### Template Processing System
+
+Note that _JSXSparker_ has two separate, intertwined components. 
+
+On the one, hand, it is a set of templates - pre-written script code that you can use. 
+
+On the other hand, less obvious, it also includes a template processing system (_JSXSparkerConfig_). 
+
+These two components are quite separate from one another. If you prefer a totally different coding style, nothing stops you from replacing or tweaking the template files to make them your own, while still retaining the template processing features offered by _JSXSparkerConfig_.
 
 ## Set up your workstation
 
-In order to follow along with the cookbook below, you need to make sure your computer is set up propery.
+In order to follow along with this cookbook, you need to make sure your computer is set up properly.
 
-1) Preferably, you need to have Adobe InDesign 2020 or higher installed.  It also works with other Adobe Creative Cloud apps, but some of the details will be different: all apps handle ExtendScript slightly differently.
+1) Preferably, you need to have _Adobe InDesign 2020_ installed.  It also works with other Adobe Creative Cloud apps and versions, but some of the details will be different: all apps handle ExtendScript slightly differently.
 
-2) You need Visual Studio Code installed
+2) You need _Visual Studio Code_ installed
 
 https://code.visualstudio.com/
 
-3) You need the ExtendScript Debugger plugin installed
+3) You need the _ExtendScript Debug_ plugin installed into _Visual Studio Code_
 
 https://marketplace.visualstudio.com/items?itemName=Adobe.extendscript-debug
 
-## Make a copy of JSXSparker
+## Make a copy of _JSXSparker_
 
-Visit the Github repository and download JSXSparker. The latest version can always be found at:
+Visit the Github repository and download _JSXSparker_. 
+
+The latest version can always be found at:
 
 https://github.com/zwettemaan/JSXSparker/archive/master.zip
 
 Unzip the archive.
 
-You should now have a directory `JSXSparker-master`. You can rename this to a more descriptive name if you want, or leave it as-is if you're still experimenting.
+You should now have a directory `JSXSparker-master`. 
 
-## Mac Only: dequarantine the JSXSparkerConfig application
+You can rename this directory with a more descriptive name if you want, or you can leave the name as-is, especially when you're still experimenting.
 
-By default, the JSXSparkerConfig application will not run correctly on your Mac.
+## Mac Only: dequarantine the _JSXSparkerConfig_ application
 
-To allow it to function you _must_ run a command line script after unzipping the archive. You need to do this every time you go back to square 1, immediately after you unzip the archive. It only needs to be done once after unzipping. Once it's done, it's done and does not need to be done again until you trash the folder, and start over with a fresh unzip.
+Straight after being unzipped, the _JSXSparkerConfig_ application will not run correctly on your Mac.
+
+To allow it to function you _must_ run a command line script straight after unzipping the archive. 
 
 Use the Finder to find the `Mac/initialSetupConfigApp.command` icon.
 
@@ -56,13 +91,17 @@ Right-click or Ctrl-click this icon and select 'Open' from the contextual menu.
 
 If a dialog shows up, click 'Open'.
 
-<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/dequarantine.png" width="300">
+<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/dequarantine.png" width="400">
+
+You need to do this every time you 'go back to square 1', i.e. immediately after you unzip the archive. 
+
+It only needs to be done once after unzipping, and once it's done, it's done and does not need to be done again until you trash the folder, and start over with a fresh unzip.
 
 You can close the Terminal window after the dequarantine is complete.
 
 <img src="https://github.com/zwettemaan/JSXSparker/wiki/images/console.png" width="600">
 
-## Convert the templates into a useful script
+## Convert The Templates Into a Useful Script
 
 Mac: in the Finder, double-click the `Mac/JSXSparkerConfig.app` icon.
 
@@ -72,27 +111,27 @@ A dialog should appear. In this dialog you can configure some basic elements of 
 
 <img src="https://github.com/zwettemaan/JSXSparker/wiki/images/config.png" width="600">
 
-When you hover over the setting, some helpful info will be displayed.
+When you hover your mouse cursor over a setting, some helpful info will be displayed.
 
-For your first run-through, you can leave all the settings as they are and immediately click the _Generate_ button.
-
-Later on, you can start experimenting and change some of the settings. 
+For your first run-through, you can leave all the settings as they are and immediately click the _Generate_ button. Later on, you can start experimenting and change some of the settings. 
 
 ## Editing the script
 
-Your starter script has now been generated in the file `run.jsx`. 
+Your starter script has now been generated in the file `run.jsx` in the top-level directory of JSXSparker.
 
-Make sure to use a proper text editor (VSCode, Sublime Text, BBEdit, UltraEdit, Notepad++, TextWrangler, Atom, TextMate...). 
+To edit the scripts, make sure to use a proper text editor (e.g. VSCode aka. Visual Studio Code, Sublime Text, BBEdit, UltraEdit, Notepad++, TextWrangler, Atom, TextMate...). 
 
-Do not use a word processor (MS Word, Pages, TextEdit, WordPad...). 
+Do not use a word processor (e.g. MS Word, Pages, TextEdit, WordPad...). 
 
-Open/Save with a word processor will almost certainly change the script in weird and wonderful ways and the script will not run any more.
+Open/Save with a word processor will almost certainly change the script in weird and wonderful ways and the script will not run any more (e.g. straight quotes might become curly quotes and that's immediate death to your script).
 
-The script is pre-configured with a VSCode workspace. 
+The script generated by JSXSparkerConfig is pre-configured with a VSCode workspace. 
 
-If you have VSCode installed with the optional ExtendScript Debugger, you can simply open the workspace file you find in the VSCode subdirectory.
+If you have VSCode installed with the optional ExtendScript Debug plugin, you can simply open the workspace file you find in the _VSCode_ subdirectory.
 
-I am assuming you have Adobe InDesign 2020 installed. If not, the following process will also work using any of the other supported applications, but the details will be slightly different (e.g. InDesign scripts will be run from the Scripts panel, whereas Illustrator scripts will run from the File - Scripts menu).
+I am assuming you have Adobe InDesign 2020 installed. 
+
+If not, the following process will also work using any of the other supported applications, but the details will be slightly different (e.g. InDesign scripts will be run from the Scripts panel, whereas Illustrator scripts will run from the File - Scripts menu).
 
 `run.jsx` will be similar to:
 ```
@@ -132,7 +171,7 @@ function main() {
 ```
 ## Running the script
 
-There are multiple ways to do this.
+There are two easy ways to do this.
 
 ### Installing the script
 
@@ -148,9 +187,11 @@ On Windows: In Explorer, double-click the command-line script `Windows\localDebu
 
 The script will now be available in the application and you can run it by double-clicking `run.jsx` or selecting the script name from the File - Scripts menu.
 
-Note that JSXSparker is using symbolic links: the script is NOT copied to the Scripts Panel directory. Instead, the Scripts Panel directory will contain a symbolic link to the script inside the JSXSparker-master directory. 
+Note that JSXSparker is using symbolic links: the script is NOT copied to the Scripts Panel directory. 
 
-By not making a copy of the script, we can avoid ending up with two separate copies of the script which can cause a lot of confusion.
+Instead, the Scripts Panel directory will contain a symbolic link to the script inside the JSXSparker-master directory. 
+
+By NOT making a copy of the script, we can avoid ending up with two separate copies of the script, which could cause a lot of unnecessary confusion.
 
 ### Removing the script
 
