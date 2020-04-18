@@ -105,6 +105,18 @@ You can close the Terminal window after the dequarantine is complete.
 
 <img src="https://github.com/zwettemaan/JSXSparker/wiki/images/console.png" width="600">
 
+## Windows-only: Get Past Scary Dialogs
+
+When running the config app or some of the .bat files, Windows will be somewhat uncooperative.
+
+You'll get things like this thrown at you:
+
+<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/whot.png" width="600">
+
+Click _More Info_, then _Run Anyway_
+
+<img src="https://github.com/zwettemaan/JSXSparker/wiki/images/arighty.png" width="600">
+
 ## Convert The Templates Into a Useful Script
 
 Mac: in the Finder, double-click the `Mac/JSXSparkerConfig.app` icon.
