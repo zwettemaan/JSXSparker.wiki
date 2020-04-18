@@ -47,7 +47,7 @@ To start off, familiarize yourself with the _JSXSparker_ workflow and go through
 
 Note that _JSXSparker_ has two separate, intertwined components. 
 
-On the one, hand, it is a set of templates - pre-written script code that you can use. 
+On the one hand, it is a set of templates - pre-written script code that you can use. 
 
 On the other hand, less obvious, it also includes a template processing system (_JSXSparkerConfig_). 
 
