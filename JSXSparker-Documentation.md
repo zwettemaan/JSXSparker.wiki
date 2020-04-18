@@ -1,5 +1,7 @@
 # How to use
 
+NOTE: This project is current an alpha version. A fair number of things are still unfinished.
+
 ## Before we start
 
 ### About
