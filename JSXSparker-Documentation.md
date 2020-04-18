@@ -59,6 +59,8 @@ In order to follow along with this cookbook, you need to make sure your computer
 
 1) Preferably, you need to have _Adobe InDesign 2020_ installed.  It also works with other Adobe Creative Cloud apps and versions, but some of the details will be different: all apps handle ExtendScript slightly differently.
 
+Note: work in progress. I've got InDesign and Illustrator covered; more apps soon
+
 2) If you want to debug, you need _Visual Studio Code_ installed
 
 https://code.visualstudio.com/
