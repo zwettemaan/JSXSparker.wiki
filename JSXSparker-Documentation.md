@@ -187,7 +187,7 @@ function main() {
 ```
 ## Running the script
 
-There are two easy ways to do this. The first option works in cases where you have _not_ installed VSCode.
+There are two easy ways to do this. The first option works in cases where you have _not_ installed _VSCode_.
 
 ### Installing the script
 
@@ -195,23 +195,23 @@ The first option is to install the script into the application.
 
 For InDesign, this will make the script appear on the Scripts Panel. 
 
-For Illustrator, this will add the script to the File - Scripts menu.
+For Illustrator, this will add the script to the _File - Scripts_ menu.
 
 On Mac: In the Finder, double-click the command-line script `Mac/localDebugInstall.command`
 
 On Windows: In Explorer, double-click the command-line script `Windows\localDebugInstall.bat`
 
-The script will now be available in the application and you can run it by double-clicking `run.jsx` or selecting the script name from the File - Scripts menu.
+The script will now be available in the application and you can run it by double-clicking `run.jsx` or selecting the script name from the _File - Scripts_ menu.
 
-Note that JSXSparker is using symbolic links: the script is NOT copied to the Scripts Panel directory. 
+Note that _JSXSparker_ is using symbolic links: the script is NOT copied to the _Scripts Panel_ directory. 
 
-Instead, the Scripts Panel directory will contain a symbolic link to the script inside the JSXSparker-master directory. 
+Instead, the _Scripts Panel_ directory will contain a symbolic link to the script inside the _JSXSparker-master_ directory. 
 
 By NOT making a copy of the script, we can avoid ending up with two separate copies of the script, which could cause a lot of unnecessary confusion.
 
 ### Removing the script
 
-After testing, you might want to remove the script from the Scripts Panel or Scripts menu item. 
+After testing, you might want to remove the script from the _Scripts_ panel or _Scripts_ menu item. 
 
 To do that, double-click `Mac/clean.command` or `Windows\clean.bat`
 
@@ -219,9 +219,9 @@ To do that, double-click `Mac/clean.command` or `Windows\clean.bat`
 
 We can also debug and run the script from the debugger, without needing to install it.
 
-In VSCode open the workspace file VSCode/JSXSparker.code-workspace file. 
+In VSCode open the workspace file `VSCode/JSXSparker.code-workspace` file. 
 
-You can click the 'debugger' icon. You should then see a JSXSparker debug configuration. Click the green arrow to run in the debugger.
+You can then click the 'debugger' icon. You should then see a _JSXSparker_ debug configuration. Click the green arrow to run in the debugger.
 
 
 
