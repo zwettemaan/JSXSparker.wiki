@@ -24,6 +24,10 @@ _JSXSparker_ is NOT a ready-to-run script.
 
 Instead it is a script template: a bunch of template files that are progenitors to a script.
 
+The minimum requirements to use _JSXSparker_ are: an Adobe Creative Cloud application, and a text editor. That's enough to get going.  
+
+But _JSXSparker_ works best when you also have Microsoft <a href="https://code.visualstudio.com/">_Visual Studio Code_</a> and the Adobe's <a href="https://marketplace.visualstudio.com/items?itemName=Adobe.extendscript-debug">_ExtendScript Debugger_<a> plugin installed. Both are free to install and use.
+
 The workflow is as follows:
 
 1) Get a copy of _JSXSparker_ from GitHub
