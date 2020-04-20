@@ -65,7 +65,7 @@ Note: work in progress. I've got InDesign and Illustrator covered; more apps soo
 
 https://code.visualstudio.com/
 
-3) For debugging, you need the _ExtendScript Debug_ plugin installed into _Visual Studio Code_
+3) For debugging, you need the _ExtendScript Debugger_ plugin installed into _Visual Studio Code_
 
 https://marketplace.visualstudio.com/items?itemName=Adobe.extendscript-debug
 
