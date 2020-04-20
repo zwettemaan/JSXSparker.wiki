@@ -125,9 +125,9 @@ Click _More Info_, then _Run Anyway_
 
 ## Convert The Templates Into a Useful Script
 
-Mac: in the Finder, double-click the `Mac/_SparkerConfig_.app` icon.
+Mac: in the Finder, double-click the `Mac/SparkerConfig.app` icon.
 
-Windows: in Explorer, double-click the `Windows\_SparkerConfig_.exe` icon.
+Windows: in Explorer, double-click the `Windows\SparkerConfig.exe` icon.
 
 A dialog should appear. In this dialog you can configure some basic elements of the script that will be generated.
 
