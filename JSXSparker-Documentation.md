@@ -73,9 +73,15 @@ https://marketplace.visualstudio.com/items?itemName=Adobe.extendscript-debug
 
 Visit the Github repository and download _JSXSparker_. 
 
-The latest version can always be found at:
+The latest release version can be found at:
+
+https://github.com/zwettemaan/JSXSparker/archive/release.zip
+
+If you want to live dangerously, the latest (possibly unstable) version can be found at
 
 https://github.com/zwettemaan/JSXSparker/archive/master.zip
+
+This master version is what I am currently working on, and might or might not work as expected. 
 
 Unzip the archive.
 
