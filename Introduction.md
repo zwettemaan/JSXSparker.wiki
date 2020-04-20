@@ -21,7 +21,7 @@ Instead it is a script template: a bunch of template files that are progenitors 
 The workflow is as follows:
 
 1) Get a copy of JSXSparker from GitHub
-2) Run the JSXSparkerConfig application. This gives you a configuration dialog, then reads the templates and generates the script for you.
+2) Run the SparkerConfig application. This gives you a configuration dialog, then reads the templates and generates the script for you.
 3) (Optional): Detach your JSXSparker directory. This cuts the umbilical cord between your local copy and this Github repository. You now have an independent scripting project with helper scripts at your disposal.
 4) Use the facilities of JSXSparker to install your script, run your script, debug your script. JSXSparker knows where to install your script, how to configure VSCode...
 
