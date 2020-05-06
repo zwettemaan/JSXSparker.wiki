@@ -199,25 +199,33 @@ There are two easy ways to do this. The first option works in cases where you ha
 
 The first option is to install the script into the application.
 
-For InDesign, this will make the script appear on the Scripts Panel. 
+For InDesign and InCopy, this will make the script appear on the Scripts Panel. 
 
-For Illustrator, this will add the script to the _File - Scripts_ menu.
+For Illustrator, this will add the script to the _File - Scripts_ submenu.
+
+For Photoshop, the script will be under a submenu (Scripts, Automation...) of the _File_ menu.
+
+For Bridge, the script will be visible for double-clicking in the Bridge main window.
+
+For Premiere Pro, the script will be available in the _Window - Extensions - Rorohiko Script Runner_
 
 On Mac: In the Finder, double-click the command-line script `Mac/localDebugInstall.command`
 
 On Windows: In Explorer, double-click the command-line script `Windows\localDebugInstall.bat`
 
-The script will now be available in the application and you can run it by double-clicking `run.jsx` or selecting the script name from the _File - Scripts_ menu.
+The script will now be available in the application. You can run it from within the application (e.g. double-click on scripts panel or select it from a menu).
 
-Note that _JSXSparker_ is using symbolic links: the script is NOT copied to the _Scripts Panel_ directory. 
+Note that _JSXSparker_ is using symbolic links: the script is NOT copied to the app-specific scripts directory. 
 
-Instead, the _Scripts Panel_ directory will contain a symbolic link to the script inside the _JSXSparker-master_ directory. 
+Instead, the app-specific directory will contain a symbolic link to the script inside the _JSXSparker-master_ directory. 
 
 By NOT making a copy of the script, we can avoid ending up with two separate copies of the script, which could cause a lot of unnecessary confusion.
 
+If you make a change to the script, that change will immediately take effect as soon as you save the script file.
+
 ### Removing the script
 
-After testing, you might want to remove the script from the _Scripts_ panel or _Scripts_ menu item. 
+After testing, you might want to remove the script from the app-specific script directory. 
 
 To do that, double-click `Mac/clean.command` or `Windows\clean.bat`
 
