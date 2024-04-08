@@ -26,7 +26,7 @@ The advantage of using command-line scripts is that you can inspect them with a 
 
 Take note that _JSXSparker_ is NOT a starter script. It is a _precursor_ to a starter script. 
 
-_JSXSparker_ is a template that can customized to become a starter script with a few clicks. 
+_JSXSparker_ is a template that can be customized to become a starter script with a few clicks. 
 
 Immediately after you get hold of _JSXSparker_, there is no script to run yet. 
 You first need to go through a configuration step, and only then will the script be ready to run.
@@ -37,7 +37,7 @@ As you go through the motions, you will see some text-based console windows flas
 
 That can be disconcerting in the beginning. Console windows tend to get filled with a lot of unimportant gobbledygook, mixed with some small nuggets of useful information.
 
-It will take some getting used to, but after a while, you'll be able to tell between what is the useful info and what is the useless fluff being shown in those console windows. I've tried to make relevant info as obvious as possible, e.g. by adding white space to the console output.
+It will take some getting used to, but after a while, you'll be able to tell the difference between what is the useful info and what is the useless fluff being shown in those console windows. I've tried to make relevant info as obvious as possible, e.g. by adding white space to the console output.
 
 ### Rinse, Repeat
 
