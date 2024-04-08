@@ -69,6 +69,8 @@ https://code.visualstudio.com/
 
 https://marketplace.visualstudio.com/items?itemName=Adobe.extendscript-debug
 
+Note: if you are using a Mac with an M1, M2... processor (instead of an x86), you MUST run Visual Studio in Rosetta mode: right-click the VSCode application in the Finder, and click the checkbox to run it under Rosetta.
+
 ## Make a copy of _JSXSparker_
 
 Visit the Github repository and download _JSXSparker_. 
